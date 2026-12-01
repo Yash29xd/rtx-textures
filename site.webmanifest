@@ -1,0 +1,16 @@
+{
+  "name": "RTX Textures (128x) Archive",
+  "short_name": "RTX Textures",
+  "description": "Archived showcase, interactive 3D texture lab, and verified download proof for RTX Textures (RT 1-RT 10) by yash29xd (formerly growingchannel).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07090e",
+  "theme_color": "#07090e",
+  "icons": [
+    {
+      "src": "./textures/pack.png",
+      "sizes": "128x128",
+      "type": "image/jpeg"
+    }
+  ]
+}
